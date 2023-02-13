@@ -1,4 +1,7 @@
 https://github.com/nextcloud/all-in-one/blob/main/docker-compose.yml
+The link up above is what is used to help me.
+Then from there I made a directory and naming git, from there I had cd into git and from there I had just did wget - (the link down below) which is the raw code so that way whatever that is in that code is linked to the link and it transfered over to the wget because im getting the link and installing it into git directory. From there I had then did "docker compose up -d", and lastly I did docker ps and then I had went into the google webpage and typed in my hostname or ip address along with the port which in this case was port 8080.
+
 https://raw.githubusercontent.com/nextcloud/all-in-one/main/docker-compose.yml
 ```yml
 volumes:
