@@ -1,5 +1,6 @@
 https://github.com/nextcloud/all-in-one/blob/main/docker-compose.yml
 https://raw.githubusercontent.com/nextcloud/all-in-one/main/docker-compose.yml
+```yml
 volumes:
   nextcloud_aio_mastercontainer:
     name: nextcloud_aio_mastercontainer # This line is not allowed to be changed
@@ -47,3 +48,4 @@ services:
   #     - ./data:/data
   #     - ./sites:/srv
   #   network_mode: "host"
+```
